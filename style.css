@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --primary: #c45b00;
+    --secondary: #ffe8c8;
+    --bg: #fffdf6;
+    --card-bg: #ffffff;
+    --text: #3b2f2f;
+    --shadow: rgba(0,0,0,0.15);
+}
+
+/* Page */
+body {
+    background: var(--bg);
+    color: var(--text);
+    animation: fade 1s;
+}
+
+@keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Language Buttons */
+.lang-box {
+    text-align: right;
+    padding: 15px;
+}
+
+.lang-btn {
+    padding: 6px 15px;
+    margin-left: 5px;
+    border: none;
+    background: var(--primary);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+/* Sections */
+.section {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 28px;
+    padding-bottom: 10px;
+}
+
+.section h2::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: var(--primary);
+    display: block;
+    margin: 10px auto;
+    border-radius: 3px;
+}
+
+/* Cards */
+.items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    grid-gap: 20px;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px var(--shadow);
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px var(--shadow);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: linear-gradient(45deg, #ff8c42, #c45b00);
+    padding: 12px 30px;
+    margin-top: 15px;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    letter-spacing: 1px;
+}
+
+/* Floating WA Button */
+.float-wa {
+    position: fixed;
+    bottom: 18px;
+    right: 18px;
+    font-size: 30px;
+    background: #25d366;
+    padding: 12px 17px;
+    color: white;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 4px 10px var(--shadow);
+}
+
+/* Popup */
+.popup {
+    display: none;
+    position: fixed;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 85%;
+    max-width: 350px;
+    text-align: center;
+}
+
+.popup-content img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.close {
+    float: right;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--secondary);
+    margin-top: 30px;
+}

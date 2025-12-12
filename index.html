@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Deepa's Homemade Vadagam</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background: maroon;
+            margin: 0;
+            font-family: Arial;
+            color: white;
+        }
+
+        header {
+            background: wheat;  
+            padding: 20px;
+            border-radius: 0 0 12px 12px;
+            color: maroon;
+        }
+
+        
+        footer {
+            background: wheat; 
+            padding: 15px;
+            border-radius: 12px 12px 0 0;
+            color: maroon;
+        }
+
+        .how-to-order {
+            background: #fff7e6;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px auto;
+            width: 90%;
+            max-width: 800px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            color: black;
+        }
+
+        .how-to-order h2 {
+            text-align: center;
+            color: #c45b00;
+            margin-bottom: 15px;
+        }
+        .how-to-order ol {
+            font-size: 17px;
+            line-height: 1.8;
+            padding-left: 20px;
+        }
+
+        
+        .qr-img {
+            width: 150px;
+            height: auto;
+            display: block;
+            margin: auto;
+            border-radius: 8px;
+        }
+
+        .lang-btn {
+            padding: 8px 15px;
+            border: none;
+            background: #ff9800;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-left: 5px;
+        }
+        .btn {
+            background: green;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+        .order {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        header, footer, section {
+            text-align: center;
+            padding: 15px;
+        }
+
+        .varieties .items {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            width: 200px;
+            background: #fff5f0;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+            color: black;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div style="text-align:right; padding:15px;">
+        <button onclick="setLanguage('en')" class="lang-btn">English</button>
+    </div>
+
+    <header>
+        <h1 id="title">Deepa's Homemade Vadagam</h1>
+        <p id="tagline">Fresh • Hygienic • Traditional Taste</p>
+    </header>
+
+    <section class="about">
+        <h2 id="about-title">About Our Homemade Vadagam</h2>
+        <p id="about-text">
+            Deepa’s Homemade Vadagam is prepared with pure care, tradition, and the love that only a mother can give. Every batch is made using age-old methods followed in our home, ensuring authentic South Indian taste in every spoon. We do not use any preservatives, chemicals, or artificial colours. Each vadagam is sun-dried naturally, allowing the flavours of onion, garlic, curry leaves, and spices to blend beautifully. Our focus is on hygiene, quality, and consistency — the same taste we serve at home, now shared with you. If you are someone who loves traditional cooking, our homemade vadagam will make every meal richer and more flavourful.
+        </p>
+    </section>
+
+    <section class="varieties">
+        <h2 id="var-title">Vadagam Varieties</h2>
+
+        <div class="items">
+            <div class="card">
+                <img src="https://th.bing.com/th/id/OIP.7paTmz1trYkfoSUfUGZ5_AAAAA?w=150&h=180&c=7&r=0&o=7">
+                <h3 id="item1">Onion Vadagam</h3>
+                <p class="price" id="rate1">₹250 / 1kg</p>
+            </div>
+
+            <div class="card">
+                <img src="https://srivarahafoods.com/cdn/shop/files/Arisi-Rice-Koozh-Vadam-Vadagam-Vathal.webp?v=1750332109">
+                <h3 id="item2">Rice Vadagam</h3>
+                <p class="price" id="rate2">₹150 / 1kg</p>
+            </div>
+
+            <div class="card">
+                <img src="https://www.bing.com/th/id/OIP.01wvCa3nxlQ5Mbs83PjiKQHaEj?w=261&h=211">
+                <h3 id="item3">Thaalipu Vadagam</h3>
+                <p class="price" id="rate3">₹160 / 1kg</p>
+            </div>
+
+            <div class="card">
+                <img src="https://www.bing.com/th/id/OIP.P_MT0YONzSQwUZdv6s3eHwHaHI?w=174&h=211">
+                <h3 id="item4">Garlic Vadagam</h3>
+                <p class="price" id="rate4">₹120 / 1kg</p>
+            </div>
+
+            <div class="card">
+                <img src="https://th.bing.com/th/id/OIP.0fuFvknxPUU4a-xw25Rk-QHaHa?w=164&h=180">
+                <h3 id="item5">Karuveppilai Vadagam</h3>
+                <p class="price" id="rate5">₹150 / 1kg</p>
+            </div>
+
+            <div class="card">
+                <img src="https://th.bing.com/th/id/OIP.EK3CvYzRfHcYfdBVqF6O1wHaHa?w=170&h=180">
+                <h3 id="item6">Katthari Vadagam</h3>
+                <p class="price" id="rate6">₹200 / 1kg</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-to-order">
+        <h2>How to Place an Order</h2>
+        <ol>
+            <li>Click the <b>Order via WhatsApp</b> button.</li>
+            <li>Type: <b>"I want to place an order"</b>.</li>
+            <li>Mention the <b>Vadagam variety</b>.</li>
+            <li>Specify the <b>quantity</b>.</li>
+            <li>Pay via <b>GPay / PhonePe / Paytm</b> or Cash on Delivery.</li>
+            <li>Share the <b>payment screenshot</b> if paid online.</li>
+            <li>Delivery within <b>2 days</b>.</li>
+        </ol>
+    </section>
+
+    <section class="order">
+        <h2 id="order-title">Order Now</h2>
+        <a id="order-btn"
+           href="https://wa.me/918903944029?text=I want to place an order for Deepa's vadagam"
+           class="btn">Order via WhatsApp</a>
+    </section>
+
+    <section class="qr">
+        <h2 id="qr-title">Scan & Pay (GPay / PhonePe / Paytm)</h2>
+
+        <img src="C:\Users\DELL\Downloads\WhatsApp Image 2025-12-12 at 12.02.18 PM (1).jpeg" class="qr-img">
+
+        <p id="qr-text">Scan the code above for quick payment.</p>
+    </section>
+
+    <section class="contact">
+        <h2 id="con-title">Contact</h2>
+        <p id="con1"><b>📞 WhatsApp:</b> 8903944029</p>
+        <p id="con2"><b>📍 Location:</b> Thiruthuraipoondi,Thiruvarur, Tamil Nadu</p>
+        <p id="con3"><b>❤️ Homemade with love by my Mother</b></p>
+    </section>
+
+    <footer>
+        <p>Made the Old Way. Loved Today.</p>
+        <p id="footer">Deepa's Homemade Vadagam | Designed by Kalaipriya</p>
+    </footer>
+
+</body>
+</html>
